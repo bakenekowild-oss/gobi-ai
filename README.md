@@ -7,7 +7,7 @@ Guruvu garu kosam personal AI chat app. Dark chat UI, Telugu Roman lo matladuthu
 ## Em undi
 
 - Muse laga dark chat UI, message bubbles, typing indicator
-- Brain: Groq `openai/gpt-oss-20b`, quota/rate-limit aithe automatic ga `llama-3.3-70b-versatile` fallback
+- Brain: Groq `openai/gpt-oss-20b`, quota/rate-limit aithe automatic ga `openai/gpt-oss-120b` fallback
 - Persona: Gobi, blunt/direct, user ni "Guruvu garu" + formal "meeru" tho address chesthundi
 - Memory: Settings lo user facts/preferences save cheyyachu; chat lo `gurthu pettuko: ...` ani cheppina kuda save avuthundi. Memory prathi request ki prompt lo velthundi
 - Chat history phone lone save avuthundi (last 100 messages)
